@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Rebuildable demo dependencies and browser artifacts
+demo-src/node_modules/
+output/playwright/

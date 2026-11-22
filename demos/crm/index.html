@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+
+<html data-clientmanager-demo-version="2" lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+
+<title>ClientManager · Demo</title>
+<!-- Fonts -->
+<link href="https://fonts.bunny.net" rel="preconnect"/>
+<link href="https://fonts.bunny.net/css?family=instrument-sans:400,500,600,700&amp;display=swap" rel="stylesheet">
+<!-- Scripts -->
+<link href="./app.css" rel="stylesheet"/> <meta name="robots" content="noindex"><link rel="stylesheet" href="./demo.css"><link rel="stylesheet" href="./banner.css"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%234543a6'/%3E%3C/svg%3E"></head>
+<body class="cm-app antialiased">
+<div class="cm-shell">
+<a class="cm-skip" href="#cm-main">Ir al contenido</a>
+<!-- resources/views/layouts/navigation.blade.php -->
+<nav aria-label="Navegación principal" class="cm-nav">
+<div class="cm-nav-frame">
+<div class="cm-nav-layout">
+<!-- LOGO -->
+<div class="cm-brand">
+<span aria-hidden="true" class="cm-brand-mark"></span>
+                ClientManager
+            </div>
+<!-- Menú Desktop -->
+<div class="cm-nav-links">
+<span class="cm-nav-caption">Espacio de trabajo</span>
+<a class="cm-nav-link cm-nav-disponibles" href="#available" data-view="available">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"></path></svg>
+                    Clientes Disponibles
+                </a>
+<a class="cm-nav-link cm-nav-asignados" href="#mine" data-view="mine">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><path d="M5 5h14v14H5z M8 12l2.5 2.5L16 9"></path></svg>
+                    Mis Clientes
+                </a>
+<!-- Mostrar Reportes solo si el usuario es administrador -->
+<a class="cm-nav-link cm-nav-reportes" href="#reports" data-view="reports">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><path d="M4 4v16h16M9 15v-3m5 3V9m5 6V5"></path></svg>
+                        Reportes
+                    </a>
+</div>
+<!-- USUARIO + LOGOUT (DESKTOP) -->
+<div class="cm-nav-account">
+<span class="cm-account-name">
+<span aria-hidden="true" class="cm-account-initial">V</span>
+<span><strong>Visita de demostración</strong><small>Administrador(a)</small></span>
+</span>
+<a class="cm-signout" href="../../index.html#portfolios">Volver al portafolio</a>
+</div>
+<!-- BOTÓN HAMBURGUESA (SOLO MÓVIL) -->
+<div class="cm-menu-control">
+<button aria-controls="mobile-menu" aria-expanded="false" aria-label="Menú de navegación" class="cm-menu-toggle" id="menu-toggle" type="button">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"></path></svg>
+</button>
+</div>
+</div>
+</div>
+<!-- MENÚ MÓVIL -->
+<div class="hidden cm-mobile-menu" id="mobile-menu">
+<a class="cm-nav-link cm-nav-disponibles" href="#available" data-view="available">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"></path></svg>
+            Clientes Disponibles
+        </a>
+<a class="cm-nav-link cm-nav-asignados" href="#mine" data-view="mine">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><path d="M5 5h14v14H5z M8 12l2.5 2.5L16 9"></path></svg>
+            Mis Clientes
+        </a>
+<!-- Mostrar Reportes solo si el usuario es administrador en el menú móvil -->
+<a class="cm-nav-link cm-nav-reportes" href="#reports" data-view="reports">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><path d="M4 4v16h16M9 15v-3m5 3V9m5 6V5"></path></svg>
+                Reportes
+            </a>
+<div class="cm-nav-divider"></div>
+<div class="cm-mobile-account">
+<span class="cm-account-name">Visita de demostración</span>
+<a class="cm-signout" href="../../index.html#portfolios">Volver al portafolio</a>
+</div>
+</div>
+
+</nav>
+<!-- Page Heading -->
+<!-- Page Content -->
+<main class="cm-main" id="cm-main" tabindex="-1"></main>
+</div>
+<dialog id="crm-dialog" aria-label="Nuevo cliente"></dialog><script type="module" src="./banner.js"></script><script type="module" src="./demo.js"></script></body>
+</html>
+

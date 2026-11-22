@@ -42,3 +42,28 @@ Pasos pendientes de administración (se realizan en la interfaz de GitHub):
 4. Probar idiomas, enlaces, imágenes, CV y formulario tras la publicación.
 
 No es necesario contratar otro alojamiento ni pagar por un dominio propio.
+
+## Demos interactivas sin login
+
+La sección de proyectos enlaza versiones estáticas con las interfaces originales de GitHub. Las aplicaciones públicas mantienen sus enlaces de producción. Las vistas previas del CRM, Sherly, SmartPOS y CodeWard son capturas de estas demos.
+
+| Ruta | Funciones locales |
+| --- | --- |
+| `demos/crm/` | Crear, editar y eliminar clientes; asignar y liberar; cambiar estados; agregar notas; buscar, filtrar, paginar y exportar CSV. |
+| `demos/unihelp/` | Feed, publicación y edición, respuestas, votos, solución aceptada, grupos, perfiles, tienda, notificaciones y Campus Market con reservas y chat local. |
+| `demos/smartpos/` | Ventas, gastos, caja, fiados, abonos, envases, historial, catálogo y entrada por voz según soporte del navegador. |
+| `demos/codeward/` | Patrones sobre snippets, caso ficticio para URLs, historial, políticas y exportación JSON, Markdown y SARIF. |
+
+Los datos son ficticios. Las modificaciones se guardan bajo claves `portfolio-demo-<aplicación>-*`. “Reiniciar demo” borra únicamente los cambios de la aplicación actual. No se conectan bases de datos reales, OAuth, Firebase, Gemini, correo o notificaciones push. El asistente de SmartPOS usa un parser de ejemplo, con confirmación editable; CodeWard utiliza cinco expresiones de ejemplo y no ejecuta escáneres OSS ni descarga repositorios. Las demos conservan el idioma español de las aplicaciones; los enlaces y la barra de navegación contemplan la versión inglesa del portafolio.
+
+Los archivos listos para publicar están en `demos/`; el portafolio sigue funcionando con cualquier servidor estático. Para modificar y regenerar las demos:
+
+```sh
+cd demo-src
+npm ci
+npm run build
+```
+
+Las fuentes y adaptadores locales están en `demo-src/`. El build conserva los componentes React originales, divide las secciones de Sherly con importaciones dinámicas y genera rutas de assets relativas. Los estilos y las plantillas del CRM proceden de su exportación pública y mantienen su identidad ClientManager. No se incluyen credenciales ni configuración de servicios de producción.
+
+Validación de las demos: compilación de producción, sintaxis JavaScript y flujos de navegador (publicación/respuesta/voto/solución, reservas, ventas/abonos/catálogo, seguimiento CRM y exportaciones). Revisadas a 320, 390, 768 y 1440 px, sin desbordamiento horizontal tras corregir la tabla móvil del CRM, el campo de órdenes de SmartPOS y la navegación de CodeWard. Verificados enlaces y capturas en español e inglés.
